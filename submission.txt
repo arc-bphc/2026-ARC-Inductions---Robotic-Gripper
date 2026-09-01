@@ -1,0 +1,37 @@
+Version 1 — Initial Setup
+
+What I added:
+
+Set up the project in Fusion 360.
+Created a new Assembly Design.
+Created the initial base component.
+Started the first sketch based on the reference tutorial.
+
+Challenges faced:
+
+Getting familiar with Fusion 360's interface and understanding the difference between bodies and components.
+
+What I learned:
+
+Learned how to create a new Fusion 360 design and organize a project using components.
+Learned the basics of creating and editing sketches.
+Understood why separate components are important when designing a mechanism that will later be assembled.
+
+Version 2 — Creating the Components
+
+What I added:
+
+Created the individual components required for the robotic gripper.
+Followed the reference tutorial to reproduce the required geometry.
+Used sketching and 3D modelling operations to turn the sketches into physical parts.
+
+Challenges faced:
+
+Reproducing the shapes accurately while following the tutorial.
+Understanding how different sketches and features combine to form a complete component.
+
+What I learned:
+
+Learned how to convert 2D sketches into 3D parts using Extrude.
+Learned how to work with dimensions and geometric constraints.
+Became more comfortable navigating and modifying 3D geometry in Fusion 360.
