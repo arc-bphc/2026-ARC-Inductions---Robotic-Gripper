@@ -35,3 +35,22 @@ What I learned:
 Learned how to convert 2D sketches into 3D parts using Extrude.
 Learned how to work with dimensions and geometric constraints.
 Became more comfortable navigating and modifying 3D geometry in Fusion 360.
+
+Version 3 — Assembly
+
+What I added:
+
+Brought the individual components together into an assembly.
+Positioned the components according to the reference mechanism.
+Started connecting the components using joints.
+
+Challenges faced:
+
+Correctly positioning the components before creating joints.
+Understanding which parts should remain fixed and which parts should be allowed to move.
+
+What I learned:
+
+Learned how Fusion 360 assemblies work.
+Learned how components can be connected using mechanical joints.
+Understood the importance of grounding the base component while allowing the other components to move.
