@@ -54,3 +54,24 @@ What I learned:
 Learned how Fusion 360 assemblies work.
 Learned how components can be connected using mechanical joints.
 Understood the importance of grounding the base component while allowing the other components to move.
+
+Version 4 — Joints and Motion
+
+What I added:
+
+Added the required revolute joints between the linkage components.
+Completed the mechanical linkage.
+Tested the mechanism to make sure the gripper could move.
+
+Challenges faced:
+
+Getting the joints positioned correctly.
+Avoiding over-constraining the mechanism.
+Making sure the linkage had the correct degrees of freedom.
+
+What I learned:
+
+Learned how Revolute Joints work in Fusion 360.
+Learned about degrees of freedom in mechanical assemblies.
+Learned that incorrect or excessive constraints can prevent a mechanism from moving.
+Learned how to test a joint and use its motion to verify an assembly.x
