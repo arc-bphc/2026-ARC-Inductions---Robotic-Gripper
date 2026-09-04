@@ -1,3 +1,10 @@
+
+
+Google Drive Link:
+https://drive.google.com/drive/folders/1x7juYiTEJADl5TFZNwuvoHhIq3kHePk8?usp=drive_link
+
+
+
 Version 1 — Initial Setup
 
 What I added:
@@ -75,3 +82,9 @@ Learned how Revolute Joints work in Fusion 360.
 Learned about degrees of freedom in mechanical assemblies.
 Learned that incorrect or excessive constraints can prevent a mechanism from moving.
 Learned how to test a joint and use its motion to verify an assembly.x
+
+Version 5
+1. I tried to build all the joints and for some reason i couldnt figure out whats the issue, the conflincting joint thingy has pissed me..
+2. Here I am submitting my halfly done project.
+3. I look forward to resolve my issues and improve everyday.
+4. I hope ARC would provide me with such oppurtunity.
