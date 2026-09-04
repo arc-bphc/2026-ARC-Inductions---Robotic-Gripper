@@ -25,7 +25,11 @@ Reproduce a linkage-driven robotic gripper from a reference tutorial. The object
 1. Upload all deliverables CAD files, screenshots, and recordings, to a Google Drive folder, and set the folder's sharing permissions so that anyone with the link can view it. Submissions that are not accessible to reviewers will not be evaluated.
 2.  Once the folder is ready, open a pull request against the main repository with the shared link included in your PR description, or in a new file(preferably both). Refer to the main repository for branch naming, folder structure, and any additional conventions before opening the PR.
 
-If you update your Drive folder after the pull request is open for example, by adding a deliverable you finished later, do not open a second PR. Make a corresponding change in your branch, such as updating the link or noting the addition in your submission file, commit it, and push to the same branch. The existing pull request will update automatically, and reviewers will see the revised submission.
+If you update your Drive folder after the pull request is open for example, by adding a deliverable you finished later, do not open a second PR. Make a corresponding change in your branch, such as updating the link or noting the addition in your submission file, commit it, and push to the same branch. The 
+existing pull request will update automatically, and reviewers will see the revised submission.
+
+updated since it won't let me pull a request unless i change sm im doing sm wrong arent i
+
 
 In every version of the link that you update, you can write down what you added, what challenges you faced and how you learnt new things, this will increase your chances significantly, if you just submit the deliverables, you give the reviewer lesser interest in going through your work.
 ---
