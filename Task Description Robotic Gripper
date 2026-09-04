@@ -1,0 +1,18 @@
+Name:Purvi Madaloor
+BITS_ID-2026AAPS0395H
+BITS_email-f20260395@hyderabad.bits-pilani.ac.in
+Google drive link-https://drive.google.com/drive/folders/1oZ9FwHENEgnmWznHiKS9UmdjocBsvcTR?usp=sharing
+
+Description:
+Engineering Challenges & Design Iterations:
+
+Resolving Kinematic Lockup & Over-Constraint:
+  During the initial assembly assembly phase, implementing the final two traditional linkage rods introduced redundant constraints that caused the mechanism to
+  lock up entirely. To eliminate this kinematic conflict, I re-engineered the lower links into integrated pivot pin configurations.
+  This modification freed up the necessary degrees of freedom (DoF), smoothly resolved the over-constraint errors, and established an exceptionally fluid range. 
+  of mechanical actuation.
+
+Optimizing Contact Geometry for Cylindrical Payloads: 
+  The default flat jaws provided in the base tutorial offered poor contact surface distribution for non-planar items. To dramatically improve grip stability,
+  I replaced the standard grooves with an ergonomic, open-tooth circular arc profile. This custom geometric revision allows the jaw pads to wrap around cylindrical
+  and round objects, distributing normal forces evenly and securing a reliable mechanical wrap-grip.
