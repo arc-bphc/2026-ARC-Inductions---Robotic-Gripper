@@ -29,3 +29,16 @@ If you update your Drive folder after the pull request is open for example, by a
 
 In every version of the link that you update, you can write down what you added, what challenges you faced and how you learnt new things, this will increase your chances significantly, if you just submit the deliverables, you give the reviewer lesser interest in going through your work.
 ---
+
+# Submission
+
+Name: Akash G
+ID: 2026A7CS2707H
+Drive link: https://drive.google.com/drive/folders/1YvNOut8ag5njI7LJZ124ofxLI8pfEGDn?usp=drive_link
+
+## Problems I faced
+- During insertion of gear, the gear was getting placed in the YZ plane instead of the XY plane so it me some time to figure out how to rotate the gear and align it correctly
+- Adding the joints for the arms caused some conflict with the joints with the gears and the arm started rotated weirdly, had to delete and re-add the joints with rotation limitations to fix the issue
+
+## Conclusion
+Overall, even though fusion was being quite annoying at times, this was a great experience and I learned a lot making this project.
