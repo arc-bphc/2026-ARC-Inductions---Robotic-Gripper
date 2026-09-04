@@ -1,1 +1,6 @@
 Google drive link : https://drive.google.com/drive/folders/1n-sX3yfJuod0QBZEsztkwxgDYuAo44wt?usp=sharing
+
+Originally made followed the tutorial and made the gripper. Then modefied it into an actual gripper controlled by hand.
+Used rack_and_pinion mechanism(got inspo from the rack-and-pinion in the stearing of a car).
+It includes a handle to hold the gripper with and the gripper is primarily controlled by a lever which is to be controlled by the index finger or pinky finger(whatever confortable for the user).
+Added a hook like structure to hold the pinion in place.
